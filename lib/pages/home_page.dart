@@ -25,9 +25,25 @@ class _HomePageState extends State<HomePage> {
   }
 
 @override
-Widget build(BuildContext context) {
-  return Scaffold(
-    appBar: AppBar(title: const Text('Manajemen Booking Hotel')),
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+    title: Row(
+      children: [
+        Image.network(
+          'https://cdn-icons-png.flaticon.com/512/235/235889.png',
+          width: 28,
+          height: 28,
+        ),
+        const SizedBox(width: 10),
+        const Text(
+          'RoomAja',
+          style: TextStyle(fontWeight: FontWeight.bold),
+        ),
+      ],
+    ),
+  ),
+  
     body: Stack(
       children: [
         Positioned.fill(
@@ -130,7 +146,7 @@ Widget build(BuildContext context) {
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
-                                    // 🔥 booking number + delete
+                                    
                                     Row(
                                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                                       children: [
@@ -150,7 +166,7 @@ Widget build(BuildContext context) {
 
                                     const SizedBox(height: 4),
 
-                                    // 🏨 nama hotel
+                                    // nama hotel
                                     Text(
                                       data.namaTamu,
                                       style: const TextStyle(
